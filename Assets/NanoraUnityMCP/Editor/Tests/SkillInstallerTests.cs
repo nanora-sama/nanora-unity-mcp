@@ -260,6 +260,7 @@ namespace NanoraUnityMCP.Tests
             CollectionAssert.Contains(names, "unity-scene-setup");
             CollectionAssert.Contains(names, "unity-e2e-test");
             CollectionAssert.Contains(names, "unity-performance-budget");
+            CollectionAssert.Contains(names, "unity-quality-pass");
         }
     }
 }

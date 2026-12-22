@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `unity-quality-pass` skill: takes a scene, effect, cinematic or small game from working to polished without supervision — study references, build a rough end-to-end version, then repeat render / zoom / compare passes, check 10–20 consecutive Play Mode frames (`pause` + `step`) for flicker and odd motion, play it with `simulate_input`, have a fresh subagent critique the frames, and finish with a full-quality capture and a report of what is still weak or unchecked.
+
 ## [1.2.2] - 2026-11-14
 
 ### Changed

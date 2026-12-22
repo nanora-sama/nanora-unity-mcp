@@ -126,6 +126,7 @@ ui:#StartButton         UI Toolkit の要素を名前で
 | `/unity-material-repair` | ピンクのマテリアルを見つけて直し、前後のスクリーンショットを撮る |
 | `/unity-performance-budget` | FPS・描画数・メモリを予算と比べる |
 | `/unity-scene-setup` | ライト・カメラ・地面のある新しいシーンを作る |
+| `/unity-quality-pass` | 動く状態から、見る人が感心する仕上がりまで: 実物の参考 → 描いて拡大して比べる → 連続コマのちらつき確認 → 新しい目の批評 → 残る弱点を書いた最終報告 |
 
 ## エンドポイント
 
