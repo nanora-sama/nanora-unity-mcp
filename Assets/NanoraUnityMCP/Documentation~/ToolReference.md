@@ -973,6 +973,7 @@ Install or update the bundled Unity workflow skills into `<Project>/.claude/skil
 | `unity-scene-setup` | Bootstrap a new scene (lighting, camera, ground, spawn) |
 | `unity-e2e-test` | Play-mode smoke test with assertions and capture |
 | `unity-performance-budget` | FPS / draw calls / memory budget check |
+| `unity-quality-pass` | Polish loop: references, render-zoom-compare, consecutive-frame flicker check, fresh critique, final capture |
 
 **Manifest:** Install state is tracked at `<Project>/.claude/.nanora-unity-skills.json`. Deleting this file resets tracking — subsequent installs will then treat every file in `.claude/skills/` as user-owned and skip it unless `force: true`.
 

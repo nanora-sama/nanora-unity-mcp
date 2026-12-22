@@ -96,6 +96,7 @@ Installed into `<Project>/.claude/skills/` when Claude Code is configured; your 
 | `/unity-material-repair` | Finds and fixes pink materials with before/after screenshots |
 | `/unity-performance-budget` | FPS, draw calls and memory against a budget |
 | `/unity-scene-setup` | A new scene with lighting, camera and ground |
+| `/unity-quality-pass` | Takes a scene, effect or small game from working to polished: references, render-zoom-compare passes, frame-by-frame flicker checks, a fresh critique and an honest final report |
 
 ## Endpoints
 
